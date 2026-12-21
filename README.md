@@ -1,6 +1,7 @@
 # luci-app-tailscale
 
-[English](README.md) | 简体中文
+<a href="README.EN.md"><img src="https://img.shields.io/badge/English-blue.svg" alt="English"></a>
+<a href="README.md"><img src="https://img.shields.io/badge/简体中文-brightgreen.svg" alt="简体中文"></a>
 
 `luci-app-tailscale` 是 OpenWrt 的 LuCI 管理界面，用于查看和管理 Tailscale 核心服务、节点、路由、OpenWrt 网络集成与更新。日常操作可在 LuCI 中完成，无需登录路由器逐条执行 Tailscale 命令。
 
