@@ -16,13 +16,13 @@ English | [简体中文](CN_README.md)
 Run the following command in the terminal
 
 ```bash
-curl -fsSL "https://gitlab.com/whzhni/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-tailscale
+curl -fsSL "https://gitlab.com/Jaykwok2999/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-tailscale
 ```
 
 Or:
 
 ```bash
-wget -q -O - "https://gitlab.com/whzhni/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-tailscale
+wget -q -O - "https://gitlab.com/Jaykwok2999/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-tailscale
 ```
 
 ### Manual Installation
@@ -48,7 +48,7 @@ opkg install luci-i18n-tailscale-zh-cn_*_all.ipk  # Chinese
 3. On the **Overview** page, click the power button to start the service.
 4. Click **Not logged in** to log in. QR code, open link, and AuthKey login are supported.
 
-> **Alternative Recommendation**: If you need stronger NAT traversal and lower resource usage, try [`whzhni1/luci-app-vnt2`](https://github.com/whzhni1/luci-app-vnt2).
+> **Alternative Recommendation**: If you need stronger NAT traversal and lower resource usage, try [`Jaykwok2999/luci-app-vnt2`](https://github.com/Jaykwok2999/luci-app-vnt2).
 
 ## Features
 
@@ -82,7 +82,7 @@ The **Tailscale core update** in the update page manages the Tailscale core bina
 ## Update Guide
 
 ### Default Recommended: Self-compiled Channel
-The default channel is **"GitHub Build (less than 10M)"** as shown in the interface. This channel fetches self-compiled core builds with a default mirror order of **GitLab → Cloudflare R2 → GitHub**. You can also select available sources, versions, archive files, and architectures on the update page. The GitHub project is [`whzhni1/tailscale`](https://github.com/whzhni1/tailscale).
+The default channel is **"GitHub Build (less than 10M)"** as shown in the interface. This channel fetches self-compiled core builds with a default mirror order of **GitLab → Cloudflare R2 → GitHub**. You can also select available sources, versions, archive files, and architectures on the update page. The GitHub project is [`whzhni1/tailscale`](https://github.com/Jaykwok2999/tailscale).
 
 The downloader will fetch the archive matching the device architecture, verify the SHA-256, extract the core binary, and perform a runtime check before installation. When automatic rollback is enabled, the existing core will be backed up first; if installation fails, it will attempt to restore and restart the service.
 
@@ -116,6 +116,6 @@ On the settings page, you can multi-select from the device's current LAN candida
 
 ## Project Links
 
-- LuCI Management Interface: [`whzhni1/luci-app-tailscale`](https://github.com/whzhni1/luci-app-tailscale)
-- Tailscale Self-compiled Core & Artifacts: [`whzhni1/tailscale`](https://github.com/whzhni1/tailscale)
-- GitLab Core Artifacts: [`whzhni/tailscale` releases](https://gitlab.com/whzhni/tailscale/-/releases)
+- LuCI Management Interface: [`whzhni1/luci-app-tailscale`](https://github.com/Jaykwok2999/luci-app-tailscale)
+- Tailscale Self-compiled Core & Artifacts: [`whzhni1/tailscale`](https://github.com/Jaykwok2999/tailscale)
+- GitLab Core Artifacts: [`whzhni/tailscale` releases](https://gitlab.com/Jaykwok2999/tailscale/-/releases)
