@@ -15,13 +15,13 @@
 
 终端执行以下命令
 ```bash
-curl -fsSL "https://gitlab.com/whzhni/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-tailscale
+curl -fsSL "https://gitlab.com/Jaykwok2999/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-tailscale
 ```
 
 或：
 
 ```bash
-wget -q -O - "https://gitlab.com/whzhni/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-tailscale
+wget -q -O - "https://gitlab.com/Jaykwok2999/tailscale/-/raw/main/Auto_Install_Script.sh" | sh -s luci-app-tailscale
 ```
 
 ### 手动安装
@@ -47,7 +47,7 @@ opkg install luci-i18n-tailscale-zh-cn_*_all.ipk  # 中文
 3. 在 **概览** 页点击电源按钮启动服务。
 4. 点击 **未登录** 进行登录，支持扫码、打开链接、AuthKey 三种方式登录。
 
-> **推荐替代方案**：如果需要更强的穿透能力和更低的资源占用，推荐使用 [`whzhni1/luci-app-vnt2`](https://github.com/whzhni1/luci-app-vnt2)。
+> **推荐替代方案**：如果需要更强的穿透能力和更低的资源占用，推荐使用 [`Jaykwok2999/luci-app-vnt2`](https://github.com/Jaykwok2999/luci-app-vnt2)。
 
 ## 功能一览
 
@@ -81,7 +81,7 @@ opkg install luci-i18n-tailscale-zh-cn_*_all.ipk  # 中文
 ## 更新指南
 
 ### 默认推荐：自编译渠道
-默认渠道是界面显示的 **“GitHub 编译（小于10M）”**。该渠道获取自编译核心构建，默认镜像顺序为 **GitLab → Cloudflare R2 → GitHub**，也可在更新页选择可用来源、版本、归档文件和架构。GitHub 项目为 [`whzhni1/tailscale`](https://github.com/whzhni1/tailscale)。
+默认渠道是界面显示的 **“GitHub 编译（小于10M）”**。该渠道获取自编译核心构建，默认镜像顺序为 **GitLab → Cloudflare R2 → GitHub**，也可在更新页选择可用来源、版本、归档文件和架构。GitHub 项目为 [`Jaykwok2999/tailscale`](https://github.com/Jaykwok2999/tailscale)。
 
 下载器会取得匹配设备架构的归档，校验 SHA-256，抽取核心二进制并进行运行检查后再安装。启用自动回滚时会先备份现有核心；安装失败时尝试恢复并重启服务。
 
@@ -115,6 +115,6 @@ opkg install luci-i18n-tailscale-zh-cn_*_all.ipk  # 中文
 
 ## 项目地址
 
-- LuCI 管理界面：[`whzhni1/luci-app-tailscale`](https://github.com/whzhni1/luci-app-tailscale)
-- Tailscale 自编译核心与产物：[`whzhni1/tailscale`](https://github.com/whzhni1/tailscale)
-- GitLab 核心产物：[`whzhni/tailscale` releases](https://gitlab.com/whzhni/tailscale/-/releases)
+- LuCI 管理界面：[`whzhni1/luci-app-tailscale`](https://github.com/Jaykwok2999/luci-app-tailscale)
+- Tailscale 自编译核心与产物：[`whzhni1/tailscale`](https://github.com/Jaykwok2999/tailscale)
+- GitLab 核心产物：[`whzhni/tailscale` releases](https://gitlab.com/Jaykwok2999/tailscale/-/releases)
