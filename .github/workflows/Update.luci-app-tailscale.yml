@@ -41,9 +41,9 @@ jobs:
         git clone https://github.com/whzhni1/luci-app-tailscale.git ./tmp
         mv ./tmp/* ./
         rm -rf ./tmp
-        
-        
-        
+        rm -rf ./CN_README.md
+        rm -rf ./README.md
+        rm -rf ./Auto_Install_Script.sh
         
     - name: Apply
       run: |
