@@ -40,8 +40,8 @@ jobs:
          
         git clone https://github.com/whzhni1/luci-app-tailscale.git ./tmp
         mv ./tmp/* ./
-        sed -i 's/whzhni1/Jaykwok2999/g' luci-tailscale-app/blob/main/luci-app-tailscale/htdocs/luci-static/resources/view/tailscale/update.js
         rm -rf ./tmp
+        cp -rf .github/update.js luci-app-tailscale/htdocs/luci-static/resources/view/tailscale/ 
         rm -rf ./CN_README.md
         rm -rf ./README.md
         rm -rf ./Auto_Install_Script.sh
