@@ -1,6 +1,7 @@
 # luci-app-tailscale
 
-English | [简体中文](CN_README.md)
+<a href="README.md"><img src="https://img.shields.io/badge/简体中文-brightgreen.svg" alt="简体中文"></a>
+<a href="README.EN.md"><img src="https://img.shields.io/badge/English-blue.svg" alt="English"></a>
 
 `luci-app-tailscale` is a LuCI management interface for OpenWrt, designed to view and manage the Tailscale core service, nodes, routing, OpenWrt network integration, and updates. Daily operations can be completed directly within LuCI without the need to log into the router and execute Tailscale commands line by line.
 
